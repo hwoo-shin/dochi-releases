@@ -8,7 +8,7 @@
 
 ## 설치
 
-1. 폰에서 [최신 버전](../../releases/latest)을 열고 `dochi.apk`를 받습니다.
+1. 폰에서 **[dochi.apk 바로 받기](../../releases/latest/download/dochi.apk)**를 누릅니다.
 2. 받은 파일을 누릅니다. "이 출처의 앱 설치 허용"이 뜨면 켭니다.
 3. 앱을 열고 AI(Claude, ChatGPT, Gemini)를 골라 **본인 계정**으로 로그인합니다.
 
