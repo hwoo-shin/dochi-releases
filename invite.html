@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<title>도치 친구 초대</title>
+<style>
+  body { font-family: sans-serif; background: #0f1013; color: #f3f4f6; margin: 0; padding: 40px 24px; text-align: center; }
+  a { display: block; margin: 14px auto; max-width: 320px; padding: 16px; border-radius: 16px; text-decoration: none; font-weight: bold; }
+  .main { background: #4f8ff7; color: #fff; }
+  .sub { background: #1d1f24; color: #f3f4f6; }
+  p { color: #9a9ea8; line-height: 1.6; }
+</style>
+</head>
+<body>
+<h2>🦔 도치 친구 초대</h2>
+<a class="main" id="open" href="#">도치에서 친구 등록</a>
+<a class="sub" href="https://github.com/hwoo-shin/dochi-releases/releases/latest/download/dochi.apk">앱이 없으면 설치 파일 받기</a>
+<p>안드로이드 폰에서만 돼요.<br>설치했다면 이 화면으로 돌아와 <b>친구 등록</b>을 눌러 주세요.</p>
+<script>
+  // 초대 내용은 주소의 # 뒤에만 있어 서버로 가지 않는다.
+  var code = location.hash.slice(1);
+  var open = document.getElementById('open');
+  if (/^[A-Za-z0-9_-]+$/.test(code)) open.href = 'intent://invite/' + code + '#Intent;scheme=dochi;package=app.dochi.dev;end';
+  else open.textContent = '초대 링크가 잘렸어요. 다시 받아 주세요';
+</script>
+</body>
+</html>
