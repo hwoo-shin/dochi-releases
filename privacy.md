@@ -1,0 +1,27 @@
+# 도치(Dochi) 개인정보처리방침
+
+도치는 본인과 가족이 쓰는 안드로이드 개인 비서 앱입니다. 판매하지 않습니다.
+
+## 저장하는 곳
+대화, 기억, 파일, 설정은 사용자의 휴대폰에 저장합니다. 사용자의 자료를 모으는 도치 서버는 없습니다.
+
+## 구글 드라이브·문서
+- 사용자가 직접 연결하고 허락한 경우에만 그 사용자의 드라이브를 다룹니다.
+- 하는 일: 파일 찾기와 읽기, 문서 만들기와 고치기, 올리기, 옮기기, 이름 바꾸기, 공유, 휴지통으로 옮기기. 공유와 휴지통은 매번 사용자의 승인을 받습니다.
+- 접근 토큰은 앱이 저장하지 않으며, 휴대폰의 Google Play 서비스에서 그때그때 받습니다.
+- 요청을 처리하려고 읽은 파일의 이름과 내용은 사용자가 고른 AI 서비스(Anthropic Claude, OpenAI ChatGPT, Google Gemini 중 하나)에 보내집니다. 그 서비스에서의 처리는 사용자 계정의 약관과 설정을 따릅니다.
+- 구글에서 받은 자료는 사용자가 요청한 기능에만 씁니다. 광고에 쓰거나 팔지 않고, 도치가 AI 학습에 쓰지 않으며, 앱을 만든 사람은 그 자료를 볼 수 없습니다.
+- 도치의 Google API 정보 사용은 제한적 사용 요건을 포함한 [Google API 서비스 사용자 데이터 정책](https://developers.google.com/terms/api-services-user-data-policy)을 따릅니다.
+
+## 그 밖에 휴대폰 밖으로 나가는 것
+AI에 보내는 요청(웹 검색어 포함), 사용자가 들어간 사이트, 허락한 경우 대략적인 위치, 친구에게 보내는 암호화한 글(중계 서버를 거칩니다), 승인한 미니앱의 접속, 업데이트 확인, 휴대폰의 음성 인식 서비스.
+
+## 지우기
+- 앱의 '연결'에서 구글 드라이브를 해제할 수 있습니다. 구글의 허락은 [구글 계정](https://myaccount.google.com/permissions)에서 지웁니다.
+- 앱 설정의 '정보 초기화'나 앱 삭제로 휴대폰에 저장한 자료를 지웁니다.
+
+## 문의
+https://github.com/hwoo-shin/dochi-releases/issues
+
+## Summary in English
+Dochi is a personal, non-commercial Android assistant. Data stays on the user's phone; there is no Dochi server. With the user's permission it reads and changes files in the user's own Google Drive to carry out the user's requests. File names and contents needed for a request are sent to the AI service the user chose. Google user data is not sold, not used for advertising or model training by Dochi, and the developer cannot see it. Dochi's use of information received from Google APIs adheres to the Google API Services User Data Policy, including the Limited Use requirements.
